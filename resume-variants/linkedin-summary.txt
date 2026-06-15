@@ -1,0 +1,11 @@
+Senior Software Engineer | Cloud IAM | AI/Agent Infrastructure | AWS · Go · TypeScript
+
+23+ years building production systems — from DoD defense (Secret clearance) to Capital One's Cloud IAM platform, and now AI/agent infrastructure. Founder of Brickhouse Group LLC, encompassing R3VA Lax (youth lacrosse), brickhouse-tech (open source LTS security patches), and AI/agent tooling.
+
+Core engineering owner of Capital One's Cloud IAM platform: AWS RDS Global Cluster management, VPC rollover, Secrets Manager rollout across the entire IAM platform, GitHub Enterprise Server-to-Cloud migration. Promoted Senior → Master → Lead.
+
+Open source: Founder of brickhouse-tech — providing LTS security patches for angular.js (8/11 CVEs, 2M/mo), json-schema (CVSS 9.8, 28.9M/wk), xml2js (29.1M/wk). Maintainer of gulp-sourcemaps (1.1k ★). Packages with 500k+ weekly downloads.
+
+AI/agent systems: Agent memory/knowledge graphs, skill systems, multi-agent orchestration, LLM automation — all built under brickhouse-tech.
+
+US patent holder (US 8874281). M.S. Computer Science, VCU. B.S. Mathematics, Lynchburg College.
