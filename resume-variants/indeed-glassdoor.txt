@@ -1,0 +1,84 @@
+NICHOLAS MCCREADY
+Moseley, VA 23120 | nmccready@gmail.com
+linkedin.com/in/nicholas-mccready-8158b53b | github.com/nmccready
+
+SUMMARY
+Senior Software Engineer with 23+ years of experience in cloud platform engineering, AI/agent infrastructure, and DoD systems. Core engineering owner of Capital One's Cloud IAM platform. Founder of Brickhouse Group LLC encompassing open source software (brickhouse-tech), lacrosse programs (R3VA Lax), and technology ventures. Proficient in AWS, Go, TypeScript, and AI agent frameworks. Former Secret clearance holder. US patent holder. Open source maintainer of packages with 500k+ weekly downloads.
+
+SKILLS
+• Cloud/Platform: AWS (RDS Global, VPC, Secrets Manager, Lambda, IAM, CloudFormation, DynamoDB, S3, ELB), Terraform
+• Languages: Go, TypeScript, JavaScript, Python, Ruby, Java, Scala
+• AI/Agent Infrastructure: LLM orchestration, agentic frameworks, tool-calling systems, agent memory and knowledge graphs, multi-agent orchestration
+• Backend/Data: Go, Node.js, Express, PostgreSQL, MySQL, MongoDB, SQLite, GORM, REST APIs, gRPC
+• Frontend: React, AngularJS, Vue, Emotion CSS, RxJS, Electron
+• DevOps: Docker, Kubernetes, CI/CD, GitHub Enterprise, GitLab, CircleCI, Jenkins, Linux
+• Security: Secrets management, IAM, former Secret clearance
+• Open Source: Founder of brickhouse-tech - LTS patches for critical npm packages (angular.js, json-schema, xml2js)
+
+EXPERIENCE
+
+Capital One — Lead / Master / Senior Software Engineer | Richmond, VA (Remote)
+April 2020 - Present
+• Core owner of Cloud IAM platform - operational health, stability, and evolution of identity and access infrastructure serving thousands of internal services
+• Led AWS RDS Global Cluster management across multi-region deployments with zero-downtime VPC rollover strategies
+• Architected AWS Secrets Manager rollout across entire Cloud IAM platform
+• Transitioned Cloud IAM from GitHub Enterprise Server to GitHub Enterprise Cloud
+• Designed Go-based APIs on AWS Lambda with ALB for monitoring insights
+• Promoted from Senior to Master to Lead Software Engineer
+
+SME (Strategic Mission Elements) — Senior Fullstack Engineer | Remote/MD
+November 2017 - March 2020
+• Custom software solutions for defense and commercial clients
+• Rewrote React application with hooks, context, and best practices
+• Optimized gRPC middleware APIs processing thousands of requests per second
+• Stood up private cloud platform in one month (Docker, RancherOS, JFrog Artifactory, GitLab)
+• Subject matter expert for Node.js, Electron, Docker, and CI/CD
+
+ServiceNow — Senior Full-Stack Engineer | San Diego, CA (Remote)
+May 2017 - November 2017
+• Improved ServiceNow platform targeting Service Portal components
+• Full-stack development on Node.js, Java, AngularJS, Angular, Webpack
+
+Under Armour — Senior Software Engineer | Baltimore, MD (Remote)
+March 2017 - May 2017
+• Ecommerce team: bug fixes and features on microservice isomorphic JS platform
+• Added scrollable lazy-load image caching for all products
+
+RealtyMapster (RealityMaps) — Senior Software Engineer / Tech Lead | Naples, FL (Remote)
+July 2014 - March 2017
+• Built new product from ground up for startup - full ownership of dev process, architecture, delivery
+
+NewBrandAnalytics — Senior Software Engineer | Washington, DC
+September 2013 - July 2014
+• Maintained platform in agile environment, instituted TDD practices, advised Scala best practices
+
+TrafficLand Inc. — Senior Software Engineer | Fairfax, VA
+March 2012 - September 2013
+• Built ETL pipelines, video filters, continuous deployment, SOAP-to-REST transformations
+
+Brickhouse Group LLC — Owner | Moseley, VA
+June 2026 - Present
+• Parent LLC for brickhouse-tech (open source), R3VA Lax (lacrosse programs), AI/agent infrastructure
+
+brickhouse-tech — Founder / Open Source Maintainer | Remote
+July 2012 - Present
+• LTS security patches: @brickhouse-tech/angular-lts (8/11 CVEs, 2M/mo), json-schema-lts (CVSS 9.8, 28.9M/wk), xml2js (29.1M/wk)
+• Maintainer of gulp-sourcemaps (1.1k stars)
+• debug-fabulous (~526k weekly downloads), angular-google-maps, cfn-include
+
+R3VA Lax — Founder / Business Owner | Moseley, VA
+August 2025 - Present
+• Sixes and Travel Lacrosse program emphasizing fundamentals and affordable access
+
+U.S. Department of Defense — NSWCDD — Scientist / Software Lead | Dahlgren, VA
+January 2003 - March 2012
+• Mission-critical systems for Navy, Army, DHS, Marine Corps
+• Former Secret clearance holder
+• US Patent: Cooperative Communication Control Between Vehicles (US 8874281)
+
+EDUCATION
+Virginia Commonwealth University — M.S. Computer Science (GPA 3.556) | 2003-2010
+Lynchburg College — B.S. Mathematics, Minor: Computer Science (GPA 3.38) | 1998-2002
+
+CERTIFICATIONS
+AWS Solutions Architect — previously certified, eligible for re-certification
